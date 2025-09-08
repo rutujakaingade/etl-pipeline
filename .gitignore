@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Mac system files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Don’t commit processed data outputs
+data/processed/
+
